@@ -1,0 +1,121 @@
+/* dark.css */
+.root {
+    -fx-base: #1e1e1e;
+    -fx-background-color: #1e1e1e;
+    -fx-control-inner-background: #1e1e1e;
+    -fx-text-fill: #e0e0e0;
+}
+
+.label {
+    -fx-text-fill: #e0e0e0;
+}
+
+/* Sidebar */
+.sidebar {
+    -fx-background-color: #252526;
+    -fx-border-color: transparent transparent transparent #3d3d3d;
+    -fx-border-width: 0 0 0 1;
+}
+
+/* Cards */
+.card {
+    -fx-background-color: #2d2d2d;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.4), 10, 0, 0, 4);
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: #3d3d3d;
+}
+
+/* Table View */
+.table-view {
+    -fx-background-color: #1e1e1e;
+    -fx-border-color: transparent;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #2d2d2d;
+}
+
+.table-view .column-header {
+    -fx-background-color: #2d2d2d;
+    -fx-label-padding: 10;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #b0b0b0;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell {
+    -fx-background-color: #1e1e1e;
+    -fx-text-fill: #e0e0e0;
+    -fx-border-color: transparent transparent #2d2d2d transparent;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #252525;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #37373d;
+}
+
+/* Charts */
+.chart {
+    -fx-padding: 10;
+}
+.chart-title {
+    -fx-text-fill: #e0e0e0;
+    -fx-font-size: 1.2em;
+}
+.axis {
+    -fx-tick-label-fill: #b0b0b0;
+}
+.axis:top {
+    -fx-border-color: transparent transparent #3d3d3d transparent;
+}
+.axis:bottom {
+    -fx-border-color: #3d3d3d transparent transparent transparent;
+}
+.axis:left {
+    -fx-border-color: transparent #3d3d3d transparent transparent;
+}
+.axis:right {
+    -fx-border-color: transparent transparent transparent #3d3d3d;
+}
+.chart-legend {
+    -fx-background-color: transparent;
+}
+.chart-legend-item {
+    -fx-text-fill: #e0e0e0;
+}
+
+/* Inputs */
+.text-field, .text-area, .combo-box {
+    -fx-background-color: #3c3c3c;
+    -fx-text-fill: #e0e0e0;
+    -fx-border-color: #555;
+    -fx-prompt-text-fill: #808080;
+}
+
+.combo-box .list-cell {
+    -fx-background-color: #3c3c3c;
+    -fx-text-fill: #e0e0e0;
+}
+
+/* Buttons */
+.button {
+    -fx-background-color: #007acc;
+    -fx-text-fill: white;
+}
+.button:hover {
+    -fx-background-color: #0062a3;
+}
+
+/* ScrollBar */
+.scroll-bar:vertical .track, .scroll-bar:horizontal .track {
+    -fx-background-color: #1e1e1e;
+}
+.scroll-bar:vertical .thumb, .scroll-bar:horizontal .thumb {
+    -fx-background-color: #424242;
+}
